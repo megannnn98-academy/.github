@@ -4,12 +4,12 @@
 
 ## Курсы
 
-| Курс | Материалы |
-|---|---|
-| Dagster University | [Открыть репозиторий](https://github.com/megannnn98-academy/project-dagster-university) |
-| LLM Evals и DeepEval | [Открыть репозиторий](https://github.com/megannnn98-academy/project-llm-evals) |
-| AI Evals Academy | [Открыть репозиторий](https://github.com/megannnn98-academy/project-ai-evals-academy) |
-| NLP (ШАД) | [Открыть репозиторий](https://github.com/megannnn98-academy/nlp_course_ru) |
-| Machine Learning Seminars | [Открыть репозиторий](https://github.com/megannnn98-academy/MachineLearningSeminars) |
+| Курс | Учебный сайт | Исходники |
+|---|---|---|
+| Dagster University | [Учиться](https://megannnn98-academy.github.io/project-dagster-university/) | [GitHub](https://github.com/megannnn98-academy/project-dagster-university) |
+| LLM Evals и DeepEval | [Учиться](https://megannnn98-academy.github.io/project-llm-evals/) | [GitHub](https://github.com/megannnn98-academy/project-llm-evals) |
+| AI Evals Academy | [Учиться](https://megannnn98-academy.github.io/project-ai-evals-academy/) | [GitHub](https://github.com/megannnn98-academy/project-ai-evals-academy) |
+| NLP (ШАД) | — | [GitHub](https://github.com/megannnn98-academy/nlp_course_ru) |
+| Machine Learning Seminars | — | [GitHub](https://github.com/megannnn98-academy/MachineLearningSeminars) |
 
 Авторство и лицензии оригинальных материалов указаны в соответствующих репозиториях.
